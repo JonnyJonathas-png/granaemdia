@@ -872,15 +872,19 @@
     // CONFIGURAÇÃO DO FIREBASE (PROJETO: banco-de-dados-do-app-18d8e)
     // =========================================================================
     const DEFAULT_FIREBASE_CONFIG = {
-      apiKey: "",
+      apiKey: "AIzaSyA87GpUf-TRQwaVdp91y_nFo0xiwAqkScA",
       authDomain: "banco-de-dados-do-app-18d8e.firebaseapp.com",
       projectId: "banco-de-dados-do-app-18d8e",
       storageBucket: "banco-de-dados-do-app-18d8e.firebasestorage.app",
-      messagingSenderId: "",
-      appId: ""
+      messagingSenderId: "813015739570",
+      appId: "1:813015739570:web:f79d2354f6317a0aa6adab",
+      measurementId: "G-QSW04K2L19"
     };
 
     function loadFirebaseConfig() {
+      if (DEFAULT_FIREBASE_CONFIG.apiKey && DEFAULT_FIREBASE_CONFIG.apiKey.length > 10) {
+        return DEFAULT_FIREBASE_CONFIG;
+      }
       try {
         const saved = localStorage.getItem("granaemdia_firebase_config");
         if (saved) {
